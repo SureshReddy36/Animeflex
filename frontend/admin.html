@@ -1,0 +1,104 @@
+<!-- ========================================
+     FILE: frontend/admin.html
+     ======================================== -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard | AnimeFlix</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+
+  <style>
+    .admin-container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 100px 1.5rem 3rem;
+    }
+
+    .admin-card {
+      background-color: var(--bg-card);
+      padding: 2rem;
+      border-radius: var(--border-radius);
+      margin-bottom: 2rem;
+    }
+
+    .admin-card h2 {
+      margin-bottom: 1.2rem;
+    }
+
+    .admin-card input,
+    .admin-card textarea,
+    .admin-card select {
+      width: 100%;
+      padding: 0.7rem;
+      margin-bottom: 1rem;
+      background-color: #333;
+      border: none;
+      border-radius: var(--border-radius);
+      color: #fff;
+    }
+
+    .admin-card textarea {
+      resize: vertical;
+      min-height: 100px;
+    }
+
+    .episode-row {
+      display: grid;
+      grid-template-columns: 1fr 2fr 1fr;
+      gap: 0.8rem;
+      margin-bottom: 0.8rem;
+    }
+
+    @media (max-width: 768px) {
+      .episode-row {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="/"><div class="logo">AnimeFlix Admin</div></a>
+    <nav class="nav-actions">
+      <a href="browse.html" class="btn btn-outline">Back to App</a>
+    </nav>
+  </header>
+
+  <main class="admin-container">
+
+    <div class="admin-card">
+      <h2>Add New Anime</h2>
+
+      <input type="text" id="title" placeholder="Anime Title" />
+      <input type="text" id="genre" placeholder="Genre (Action, Drama)" />
+      <input type="text" id="category" placeholder="Category (Trending Anime)" />
+      <input type="text" id="posterUrl" placeholder="Poster Image URL" />
+
+      <textarea id="description" placeholder="Anime Description"></textarea>
+
+      <h3>Episodes</h3>
+      <div id="episodes"></div>
+
+      <button class="btn btn-secondary" id="addEpisodeBtn">
+        + Add Episode
+      </button>
+
+      <br /><br />
+
+      <button class="btn btn-primary" id="submitAnimeBtn">
+        Upload Anime
+      </button>
+
+      <p class="error-message" id="adminMessage"></p>
+    </div>
+
+  </main>
+
+  <script src="js/admin.js"></script>
+</body>
+</html>

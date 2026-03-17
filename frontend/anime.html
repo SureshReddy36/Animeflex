@@ -1,0 +1,46 @@
+<!-- ========================================
+     FILE: frontend/anime.html
+     ======================================== -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anime Details | AnimeFlix</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">AnimeFlix</div>
+    <nav class="nav-actions">
+      <a href="browse.html" class="btn btn-outline">Back</a>
+    </nav>
+  </header>
+
+  <main style="padding-top: 80px;" class="section">
+
+    <div class="anime-detail-header">
+      <div class="anime-detail-poster" id="poster"></div>
+
+      <div class="anime-detail-info">
+        <h1 id="title">Loading...</h1>
+        <p class="anime-genre" id="genre"></p>
+        <p class="anime-description" id="description"></p>
+      </div>
+    </div>
+
+    <section class="episodes-section">
+      <h2 class="section-title">Episodes</h2>
+      <ul class="episode-list" id="episodeList"></ul>
+    </section>
+
+  </main>
+
+  <script src="js/mockData.js"></script>
+  <script src="js/anime.js"></script>
+
+</body>
+</html>

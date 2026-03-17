@@ -1,0 +1,61 @@
+<!-- ========================================
+     FILE: frontend/login.html
+     ======================================== -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign In | AnimeFlix</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">AnimeFlix</div>
+  </header>
+
+  <main class="auth-container">
+    <form class="auth-card" id="loginForm">
+      <h1>Sign In</h1>
+
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input 
+          type="email" 
+          id="email" 
+          name="email" 
+          placeholder="Enter your email"
+          required
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input 
+          type="password" 
+          id="password" 
+          name="password" 
+          placeholder="Enter your password"
+          required
+        />
+      </div>
+
+      <p class="error-message" id="errorMessage"></p>
+
+      <button type="submit" class="btn btn-primary btn-full">
+        Sign In
+      </button>
+
+      <p class="auth-footer">
+        New to AnimeFlix?
+        <a href="signup.html">Sign up now</a>
+      </p>
+    </form>
+  </main>
+
+  <script src="js/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,106 @@
+/* =========================
+   RESPONSIVE STYLES
+   ========================= */
+
+/* ---------- TABLETS (≤ 1024px) ---------- */
+@media (max-width: 1024px) {
+
+  .hero h1 {
+    font-size: 2.4rem;
+  }
+
+  .hero-content {
+    max-width: 90%;
+  }
+
+  .anime-card {
+    min-width: 160px;
+  }
+
+  .anime-poster {
+    height: 220px;
+  }
+
+  .section {
+    padding: 2.5rem 1.2rem;
+  }
+}
+
+/* ---------- MOBILE (≤ 768px) ---------- */
+@media (max-width: 768px) {
+
+  /* NAVBAR */
+  .navbar {
+    padding: 0 1.2rem;
+  }
+
+  .logo {
+    font-size: 1.4rem;
+  }
+
+  /* HERO */
+  .hero {
+    height: 90vh;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero-buttons .btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  /* TRENDING ROW */
+  .anime-row {
+    gap: 0.8rem;
+  }
+
+  .anime-card {
+    min-width: 140px;
+  }
+
+  .anime-poster {
+    height: 200px;
+  }
+
+  /* FEATURES */
+  .features {
+    grid-template-columns: 1fr;
+    padding: 2rem 1.5rem;
+  }
+}
+
+/* ---------- SMALL MOBILE (≤ 480px) ---------- */
+@media (max-width: 480px) {
+
+  .hero h1 {
+    font-size: 1.7rem;
+  }
+
+  .section-title {
+    font-size: 1.3rem;
+  }
+
+  .anime-card {
+    min-width: 120px;
+  }
+
+  .anime-poster {
+    height: 180px;
+  }
+
+  .footer {
+    font-size: 0.75rem;
+  }
+}
